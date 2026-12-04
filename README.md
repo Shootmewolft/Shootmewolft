@@ -26,37 +26,6 @@ I currently work at **EvolutecC**, where I contribute to internal tools, process
 
 Alongside that, I build and maintain products such as **Pikplay** and **ContractMe**, focusing on product engineering, backend reliability, frontend experience, cloud deployments, and scalable technical foundations.
 
-## Products
-
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://pikplay.com.co">
-        <img src="https://image.thum.io/get/width/1200/crop/630/https://pikplay.com.co" alt="Pikplay preview" width="100%" />
-      </a>
-      <br/>
-      <strong>Pikplay</strong>
-      <br/>
-      Gamified loyalty, cashback, rankings, and customer engagement for local businesses.
-      <br/>
-      <a href="https://pikplay.com.co">Website</a> ·
-      <a href="https://www.linkedin.com/company/pikplay/">LinkedIn</a>
-    </td>
-    <td width="50%">
-      <a href="https://www.contractme.cloud">
-        <img src="https://image.thum.io/get/width/1200/crop/630/https://www.contractme.cloud" alt="ContractMe preview" width="100%" />
-      </a>
-      <br/>
-      <strong>ContractMe</strong>
-      <br/>
-      Digital contracts, e-signatures, and rental workflow automation for Colombia.
-      <br/>
-      <a href="https://www.contractme.cloud">Website</a> ·
-      <a href="https://www.linkedin.com/company/contractme.ai/">LinkedIn</a>
-    </td>
-  </tr>
-</table>
-
 ## Tools
 
 - ⚙️ **[shoot-cli](https://github.com/Shootmewolft/shoot-cli)** — token-aware prompt compiler for cleaner LLM workflows.
