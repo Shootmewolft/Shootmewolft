@@ -44,64 +44,7 @@ I also work with companies and founders who need to launch or improve a platform
 
 <br />
 
-### `02` &nbsp;Selected work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.shootmewolft.com/en/work/pikplay"><img src="./assets/work/pikplay.jpg" alt="Pikplay" width="100%" /></a>
-      <h4>Pikplay ↗</h4>
-      <p><sub><code>CO-FOUNDER · SOFTWARE ENGINEER</code></sub></p>
-      <p>A loyalty platform for Colombian businesses: users earn cashback and join contests when they shop at partner brands.</p>
-      <p><sub>Next.js · NestJS · MySQL · AWS · Google Cloud</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://www.shootmewolft.com/en/work/contractme"><img src="./assets/work/contractme.jpg" alt="ContractMe" width="100%" /></a>
-      <h4>ContractMe ↗</h4>
-      <p><sub><code>CO-FOUNDER · SOFTWARE ENGINEER</code></sub></p>
-      <p>Landlords and agencies generate a lease in minutes, sign it online, verify the tenant and get renewal alerts.</p>
-      <p><sub>NestJS · Node.js · TypeScript</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.shootmewolft.com/en/work/entorno-digital"><img src="./assets/work/entorno-digital.jpg" alt="Entorno Digital" width="100%" /></a>
-      <h4>Entorno Digital ↗</h4>
-      <p><sub><code>SOFTWARE ENGINEER · EVOLUTECC</code></sub></p>
-      <p>A custom ERP for an assisted-living network with 5 homes in Bogotá, built as micro-frontends on top of a modular API.</p>
-      <p><sub>Next.js · NestJS · PostgreSQL · Google Cloud</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://www.shootmewolft.com/en/work/rapitodo"><img src="./assets/work/rapitodo.jpg" alt="Rapitodo" width="100%" /></a>
-      <h4>Rapitodo ↗</h4>
-      <p><sub><code>BACKEND ENGINEER · FREELANCE</code></sub></p>
-      <p>A delivery app for San Andrés island. I built the entire backend: orders, couriers with live location, payments, wallet and real-time chat.</p>
-      <p><sub>NestJS · TypeScript · PostgreSQL · AWS</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.shootmewolft.com/en/work/uflou"><img src="./assets/work/uflou.jpg" alt="Uflou" width="100%" /></a>
-      <h4>Uflou ↗</h4>
-      <p><sub><code>MOBILE DEVELOPER · EVOLUTECC</code></sub></p>
-      <p>A sustainable mobility app for iOS and Android. I owned the mobile app: features end to end, full i18n and 100% accessibility.</p>
-      <p><sub>React Native · TypeScript</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://luisreyesvanegas.com"><img src="./assets/work/luis-reyes-vanegas.jpg" alt="Luis Reyes Vanegas" width="100%" /></a>
-      <h4>Luis Reyes Vanegas ↗</h4>
-      <p><sub><code>FREELANCE</code></sub></p>
-      <p>A personal brand site built from scratch with a CMS for projects, case studies and blog, tuned for speed and SEO.</p>
-      <p><sub>Next.js · TypeScript</sub></p>
-    </td>
-  </tr>
-</table>
-
-<div align="right"><sub><a href="https://www.shootmewolft.com/en/work">See every project and case study →</a></sub></div>
-
-<br />
-
-### `03` &nbsp;Stack
+### `02` &nbsp;Stack
 
 <table>
   <tr>
@@ -124,56 +67,7 @@ I also work with companies and founders who need to launch or improve a platform
 
 <br />
 
-### `04` &nbsp;Writing &amp; speaking
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><sub><code>LATEST ON THE BLOG</code></sub></p>
-      <p>
-        <a href="https://www.shootmewolft.com/en/blog/token-aware-ai-workflows"><b>Context Engineering: why designing repositories for AI agents changes everything</b></a><br />
-        <sub>Nov 2026 · Applied AI</sub>
-      </p>
-      <p>
-        <a href="https://www.shootmewolft.com/en/blog/clean-architecture-react"><b>Pragmatic Clean Architecture in React</b></a><br />
-        <sub>Oct 2026 · Architecture</sub>
-      </p>
-      <p>
-        <a href="https://www.shootmewolft.com/en/blog/building-saas-from-barranquilla"><b>Lessons from building live SaaS products from Colombia's Caribbean coast</b></a><br />
-        <sub>Aug 2026 · Product engineering</sub>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p><sub><code>ON STAGE</code></sub></p>
-      <p>
-        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7378113212816474112/"><b>Building intelligent agents with Next.js</b></a><br />
-        <sub>Masterclass · Tech Caribe Fest 2025</sub>
-      </p>
-      <p>
-        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7332149372215853057/"><b>Clean Architecture: the path to a more maintainable frontend</b></a><br />
-        <sub>Talk · May 2025 · my first conference talk, at 19</sub>
-      </p>
-      <p>
-        <b>Pikplay pitch</b><br />
-        <sub>Pitch · Fundación Código Abierto · Dec 2024</sub>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-### `05` &nbsp;Open source
-
-| Repository | What it is |
-| :-- | :-- |
-| **[nestjs-template](https://github.com/Shootmewolft/nestjs-template)** | REST API starter with NestJS, PostgreSQL and Drizzle ORM. |
-| **[react-clean-architecture](https://github.com/Shootmewolft/react-clean-architecture)** | Keeping business rules out of React components, without the bloat. |
-| **[terraform-lab-azure](https://github.com/Shootmewolft/terraform-lab-azure)** | Infrastructure as code experiments on Azure with Terraform. |
-
-<br />
-
-### `06` &nbsp;Activity
+### `03` &nbsp;Activity
 
 <a href="https://github.com/Shootmewolft">
   <img src="https://ghchart.rshah.org/ff2442/Shootmewolft" alt="Alvaro Pedrozo's GitHub contribution chart" width="100%" />
