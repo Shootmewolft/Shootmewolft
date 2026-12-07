@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="44" viewBox="0 0 150 44" role="img" aria-label="PORTFOLIO">
+  <style>.t{font-family:"JetBrains Mono","SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace}</style>
+  <rect x="0.5" y="0.5" width="149" height="43" rx="22" fill="#0d0d11" stroke="#ff2442" stroke-opacity="0.45"/>
+  <g transform="translate(18 12)" fill="none" stroke="#ff2442" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="9"/><path d="M1 10h18M10 1c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S7.4 3.6 10 1z"/></g>
+  <text x="46" y="27" class="t" font-size="13" letter-spacing="1.2" fill="#f4f4f6">PORTFOLIO</text>
+</svg>

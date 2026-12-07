@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Alvaro Pedrozo, Software Engineer in Barranquilla, Colombia">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#f4f4f6" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.86" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#ff2442" stop-opacity="0.32"/>
+      <stop offset="0.45" stop-color="#ff2442" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ff2442" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.55" stop-color="#070709" stop-opacity="0"/>
+      <stop offset="1" stop-color="#070709" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="72" y1="0" x2="492" y2="0">
+      <stop offset="0" stop-color="#ff2442"/>
+      <stop offset="1" stop-color="#ff2442" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="420" rx="20"/></clipPath>
+    <style>
+      .sans { font-family: Inter, "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+      .rise { animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+      .d1 { animation-delay: 0.05s; } .d2 { animation-delay: 0.2s; } .d3 { animation-delay: 0.35s; } .d4 { animation-delay: 0.5s; } .d5 { animation-delay: 0.65s; }
+      .pulse { transform-origin: 1033px 72px; animation: pulse 2.4s ease-out infinite; }
+      .scan { animation: scan 6s linear infinite; }
+      .draw { stroke-dasharray: 420; animation: draw 1.4s 0.4s ease-out both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes pulse { 0% { opacity: 0.55; transform: scale(1); } 100% { opacity: 0; transform: scale(3.2); } }
+      @keyframes scan { from { transform: translateX(-300px); } to { transform: translateX(1300px); } }
+      @keyframes draw { from { stroke-dashoffset: 420; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .rise, .pulse, .scan, .draw { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="#070709"/>
+    <rect width="1200" height="420" fill="url(#grid)"/>
+    <rect width="1200" height="420" fill="url(#glow)"/>
+    <rect width="1200" height="420" fill="url(#fade)"/>
+    <rect class="scan" x="0" y="0" width="220" height="420" fill="#f4f4f6" fill-opacity="0.018"/>
+
+    <g class="rise d1"><g transform="translate(1010 222) scale(0.36)" opacity="0.9">
+      <g transform="translate(-820 -510)" fill="#f4f4f6" fill-opacity="0.92">
+        <path d="M875 603Q965 568 1024 522Q1080 560 1130 576L1074 633L973 582Q970 581 970 584L970 648L1034 675L978 731L882 694Q895 685 895 673L895 623Q895 608 875 603Z"/>
+        <path d="M1080 677Q1126 700 1170 725Q1156 736 1156 749L1156 792Q1156 807 1171 811Q1087 849 1024 900Q997 879 976 869L923 842L923 830L974 781L1075 833L1075 761L1021 736Z"/>
+        <path d="M852 810Q910 752 944 763L903 803L869 803Q863 803 858 811Z"/>
+      </g>
+      <path fill="#ff2442" d="M380.5 11.8L358 65Q354 74 348.7 80.8L348.7 58.6L337 74L95.4 320L95.4 352Q95.4 361 87.8 361Q79.8 361 79.8 353L79.8 328L69 339L69 367Q69 375.5 61.4 375.5Q53.9 375.5 53.9 368L53.9 350.8L31 373.1Q24.8 378.2 20.3 373.1Q16.6 368.1 21 362L43.8 339.6L27.2 339.6Q19.2 339.6 19.2 332.2Q19.2 324.2 27.2 324.2L59.2 324.7L69.6 314.9L48.6 314.9Q41 314.9 41 307.8Q41 300.4 49.2 300.4L85.6 300.4L338 50.4L316.5 57.2L328.1 43.1Z"/>
+    </g></g>
+
+    <g class="rise d1">
+      <text x="72" y="80" class="mono" font-size="14" letter-spacing="3" fill="#a1a1aa">SHOOT<tspan fill="#ff2442">/</tspan>MEWOLFT</text>
+    </g>
+
+    <g class="rise d1">
+      <rect x="1014" y="56" width="128" height="32" rx="16" fill="#ff2442" fill-opacity="0.1" stroke="#ff2442" stroke-opacity="0.35"/>
+      <circle class="pulse" cx="1033" cy="72" r="4" fill="#ff2442"/>
+      <circle cx="1033" cy="72" r="4" fill="#ff2442"/>
+      <text x="1046" y="77" class="mono" font-size="12" letter-spacing="1.5" fill="#f4f4f6">AVAILABLE</text>
+    </g>
+
+    <g class="rise d2">
+      <text x="68" y="182" class="sans" font-size="86" font-weight="800" letter-spacing="-3" fill="#f4f4f6">Alvaro Pedrozo<tspan fill="#ff2442">.</tspan></text>
+    </g>
+
+    <path class="draw" d="M72 214H492" stroke="url(#rule)" stroke-width="2" fill="none"/>
+
+    <g class="rise d3">
+      <text x="72" y="252" class="mono" font-size="15" letter-spacing="4" fill="#ff2442">SOFTWARE ENGINEER</text>
+    </g>
+
+    <g class="rise d4">
+      <text x="72" y="300" class="sans" font-size="24" font-weight="500" fill="#f4f4f6">I build digital products that make it to production,</text>
+      <text x="72" y="334" class="sans" font-size="24" font-weight="500" fill="#a1a1aa">and keep them running once they have users.</text>
+    </g>
+
+    <g class="rise d5">
+      <text x="72" y="382" class="mono" font-size="12.5" letter-spacing="1.5" fill="#666672">10.9685° N, 74.7813° W  ·  BARRANQUILLA, COLOMBIA  ·  CO-FOUNDER @ PIKPLAY &amp; CONTRACTME</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="19.5" fill="none" stroke="#f4f4f6" stroke-opacity="0.08"/>
+</svg>

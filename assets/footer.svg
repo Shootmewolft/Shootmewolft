@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Build with purpose. Ship with precision.">
+  <defs>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop offset="0" stop-color="#ff2442" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ff2442"/>
+      <stop offset="1" stop-color="#ff2442" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .blink { animation: none; } }
+    </style>
+  </defs>
+  <rect x="0" y="20" width="1200" height="1" fill="url(#line)"/>
+  <text x="600" y="76" text-anchor="middle" class="mono" font-size="15" letter-spacing="3" fill="#8b8b95">BUILD WITH PURPOSE<tspan fill="#ff2442"> · </tspan>SHIP WITH PRECISION<tspan class="blink" fill="#ff2442">_</tspan></text>
+</svg>
