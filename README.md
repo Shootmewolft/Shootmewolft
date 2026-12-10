@@ -53,7 +53,7 @@ I also work with companies and founders who need to launch or improve a platform
   </tr>
   <tr>
     <td><code>BACKEND</code></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,go,py,fastapi,rust,cs,dotnet&theme=dark&perline=10" alt="Node.js, NestJS, Express, Go, Python, FastAPI, Rust, C#, .NET" /></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,java,spring,go,py,fastapi,rust,cs,dotnet&theme=dark&perline=11" alt="Node.js, NestJS, Express, Java, Spring Boot, Go, Python, FastAPI, Rust, C#, .NET" /></td>
   </tr>
   <tr>
     <td><code>DATA</code></td>
