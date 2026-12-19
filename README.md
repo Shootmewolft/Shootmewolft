@@ -3,11 +3,6 @@
 <a href="https://www.shootmewolft.com/en">
   <img src="./assets/header.svg" alt="Alvaro Pedrozo — Software Engineer. I build digital products that make it to production, and keep them running once they have users." width="100%" />
 </a>
-
-<br />
-
-<a href="https://www.shootmewolft.com/en"><img src="./assets/links/portfolio.svg" alt="Portfolio" height="40" /></a>&nbsp;<a href="https://www.linkedin.com/in/apedrozo/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="40" /></a>&nbsp;<a href="mailto:alvaropedrozo07@gmail.com"><img src="./assets/links/email.svg" alt="Email" height="40" /></a>&nbsp;<a href="https://www.shootmewolft.com/cv/cv-en.pdf"><img src="./assets/links/cv.svg" alt="Resume" height="40" /></a>&nbsp;<a href="https://www.shootmewolft.com/en/blog"><img src="./assets/links/blog.svg" alt="Blog" height="40" /></a>
-
 </div>
 
 <br />
